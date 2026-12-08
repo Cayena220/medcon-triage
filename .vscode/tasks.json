@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open iOPD (XAMPP)",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": [
+        "/d",
+        "/c",
+        "start",
+        "",
+        "http://localhost/iopd_triage2/login.php"
+      ],
+      "detail": "Opens the PHP application through XAMPP Apache. Apache and MariaDB must already be running.",
+      "problemMatcher": []
+    }
+  ]
+}

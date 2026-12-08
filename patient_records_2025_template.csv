@@ -1,0 +1,1 @@
+source_record_id,encounter_datetime,final_classification,first_name,middle_name,last_name,date_of_birth,sex,primary_complaint,duration_value,duration_unit,onset_type,additional_notes,bp_systolic,bp_diastolic,heart_rate,respiratory_rate,temperature_c,spo2_percent,weight_kg,height_cm,disposition,department,dss_recommended_category,override_reason

@@ -1,0 +1,18 @@
+# Local settings and credentials
+/includes/db_config.local.php
+/.env
+/.env.*
+!/.env.example
+/.kilo/
+
+# Database copies, exports, and local reference captures
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.csv
+!/patient_records_2025_template.csv
+/assets/medcon-form-no-room-ward.png
+
+# Local logs
+*.log

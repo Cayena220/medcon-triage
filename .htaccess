@@ -1,0 +1,10 @@
+<FilesMatch "(?i)\.(sql|sql\.gz|dump|bak)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(?i)^patient_records_2025(_template)?\.csv$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes
+DirectoryIndex index.php
